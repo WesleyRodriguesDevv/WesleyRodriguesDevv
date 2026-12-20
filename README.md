@@ -9,7 +9,7 @@
 ### 👨‍💻 About me
 
 - I build multi-tenant web apps and REST APIs as a .NET backend developer at **LiberaAí**.
-- I also work with Linux infrastructure, CI/CD, and monitoring for production applications.
+- I also work with Linux infrastructure, CI/CD, DevOps practices and monitoring for production applications.
 
 ### 🛠️ Projects
 
