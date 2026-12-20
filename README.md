@@ -15,13 +15,13 @@
 
 ---
 
-### 🧠 About me
+#### 🧠 About me
 
-- 💻 I build multi-tenant web apps and REST APIs as a .NET backend developer at **LiberaAí**.
-- ⚙️ I also work with Linux infrastructure, CI/CD, DevOps practices and monitoring for production applications.
+- <sub>💻 I build multi-tenant web apps and REST APIs as a .NET backend developer at **LiberaAí**.</sub>
+- <sub>⚙️ I also work with Linux infrastructure, CI/CD, DevOps practices and monitoring for production applications.</sub>
 
-### 🛠️ Projects
+#### 🛠️ Projects
 
-- [**Dev Workflows**](https://github.com/WesleyRodriguesDevv/dev-workflows) — a Codex plugin catalog for code reviews with configurable checks, approval criteria, and a local review archive.
+- <sub>[**Dev Workflows**](https://github.com/WesleyRodriguesDevv/dev-workflows) — a Codex plugin catalog for code reviews with configurable checks, approval criteria, and a local review archive.</sub>
 
 <p align="center">☕</p>
