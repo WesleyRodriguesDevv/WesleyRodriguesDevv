@@ -9,17 +9,19 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/wesley-rodrigues-66b675304/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:wesleyrodriiguesdev@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="mailto:wesleyrodriiguesdev@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
   <a href="https://wa.me/5521997804851"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp"></a>
 </p>
 
 ---
 
-### 👨‍💻 About me
+### 🧠 About me
 
-- I build multi-tenant web apps and REST APIs as a .NET backend developer at **LiberaAí**.
-- I also work with Linux infrastructure, CI/CD, DevOps practices and monitoring for production applications.
+- 💻 I build multi-tenant web apps and REST APIs as a .NET backend developer at **LiberaAí**.
+- ⚙️ I also work with Linux infrastructure, CI/CD, DevOps practices and monitoring for production applications.
 
 ### 🛠️ Projects
 
 - [**Dev Workflows**](https://github.com/WesleyRodriguesDevv/dev-workflows) — a Codex plugin catalog for code reviews with configurable checks, approval criteria, and a local review archive.
+
+<p align="center">☕</p>
