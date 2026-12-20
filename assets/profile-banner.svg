@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-labelledby="banner-title banner-description" xml:lang="en">
+  <title id="banner-title">Wesley Rodrigues</title>
+  <desc id="banner-description">Fullstack developer and DevOps. AI, development and DevOps.</desc>
+  <rect width="1200" height="246" fill="#faf8f4"/>
+  <rect x="2" y="2" width="1196" height="242" fill="none" stroke="#e9e4db"/>
+  <g font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+    <text x="68" y="63" fill="#785b35" font-size="16" font-weight="700" letter-spacing="1.3">Fullstack developer and DevOps</text>
+    <text x="66" y="133" fill="#192432" font-size="60" font-weight="800" letter-spacing="-2.2">Wesley Rodrigues</text>
+    <text x="68" y="184" fill="#47566a" font-size="25" font-weight="500">AI, development and DevOps</text>
+  </g>
+</svg>

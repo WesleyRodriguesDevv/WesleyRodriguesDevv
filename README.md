@@ -1,8 +1,17 @@
-**Full-Stack Software Developer · .NET · DevOps**<br>
-`C#` · `ASP.NET Core` · `Node.js` · `React`<br>
-`SQL Server` · `RabbitMQ` · `Docker` · `Kubernetes` · `AWS`
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Wesley Rodrigues. Fullstack developer and DevOps. AI, development and DevOps." width="100%">
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/wesley-rodrigues-66b675304/) · [Email](mailto:wesleyrodriiguesdev@gmail.com) · [WhatsApp](https://wa.me/5521997804851)
+<p align="center">
+  <code>C#</code> · <code>ASP.NET Core</code> · <code>Node.js</code> · <code>React</code><br>
+  <code>SQL Server</code> · <code>RabbitMQ</code> · <code>Docker</code> · <code>Kubernetes</code> · <code>AWS</code>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/wesley-rodrigues-66b675304/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:wesleyrodriiguesdev@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="https://wa.me/5521997804851"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp"></a>
+</p>
 
 ---
 
