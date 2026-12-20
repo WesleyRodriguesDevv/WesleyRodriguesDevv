@@ -18,9 +18,9 @@
 
 ## Sobre mim
 
-Desenvolvedor de Software Full Stack, com foco no ecossistema .NET/C# e experiência no desenvolvimento de APIs REST, aplicações web e integrações entre sistemas.
+Desenvolvedor de Software Full Stack, com foco no ecossistema .NET/C# e sustentação de Infraestrutura.
 
-Trabalho com C#, .NET 8, ASP.NET Core, Node.js e React, além de bancos de dados relacionais e NoSQL, mensageria e processamento assíncrono.
+Trabalho com C#, .NET, ASP.NET Core Node.js e React, Bancos relacionais e não relacionais
 
 Também atuo com infraestrutura e DevOps, utilizando Linux, Docker, Kubernetes, AWS, CI/CD e ferramentas de observabilidade, participando de diferentes etapas do ciclo de desenvolvimento, implantação e manutenção de aplicações em produção.
 
@@ -33,13 +33,13 @@ Utilizo inteligência artificial e agentes de desenvolvimento para automação d
   <h3>Backend</h3>
   <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs&theme=dark" alt="Backend" />
   <h3>Frontend</h3>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=react,node&theme=dark" alt="Frontend" />
   <h3>Database & Messaging</h3>
   <img src="https://skillicons.dev/icons?i=postgres,redis,dynamodb,rabbitmq&theme=dark" alt="Database and Messaging" />
   <h3>Cloud & DevOps</h3>
   <img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,bash&theme=dark" alt="Cloud and DevOps" />
   <h3>Tools & Observability</h3>
-  <img src="https://skillicons.dev/icons?i=git,github,bitbucket,grafana,prometheus,visualstudio,vscode,postman&theme=dark" alt="Tools and Observability" />
+  <img src="https://skillicons.dev/icons?i=grafana,prometheus,serilog,uptimekuma&theme=dark" alt="Tools and Observability" />
 </div>
 <br>
 
@@ -54,32 +54,26 @@ Setembro de 2024 – Presente
 - Desenvolvimento e evolução de APIs REST e aplicações web multi-tenant com C#, .NET 8 e ASP.NET Core.
 - Desenvolvimento de funcionalidades e integração de interfaces com Razor, JavaScript e React.
 - Implementação de processos assíncronos e mensageria com RabbitMQ.
-- Desenvolvimento de funcionalidades de reconhecimento facial com FaceAiSharp e ONNX Runtime.
 - Modelagem, persistência e otimização de consultas com Entity Framework Core, SQL Server e LINQ.
-- Implementação de autenticação com JWT e gerenciamento centralizado de usuários e permissões com LLDAP.
-- Administração de ambientes Linux e gerenciamento de containers com Docker, Docker Compose e Docker Swarm.
-- Gerenciamento de ambientes e aplicações com Portainer e Komodo.
+- Administração de ambientes Linux e gerenciamento de containers com Kubernets, Portainer, Docker Compose
+- Gerenciamento de ambientes e aplicações com Komodo.
 - Automação de builds, deploys e pipelines CI/CD.
 - Monitoramento e diagnóstico de aplicações em produção com Grafana, Loki e Serilog.
-- Documentação de APIs com Swagger/OpenAPI, implementação de health checks e testes automatizados.
-
 ———
 
 ## Competências Técnicas
 
 | Área | Tecnologias e ferramentas |
 |:---|:---|
-| Backend | C#, .NET 8, ASP.NET Core, Minimal APIs, ASP.NET MVC, Node.js, REST APIs |
-| Frontend | React, JavaScript, Razor Pages, HTML5, CSS3 |
+| Backend | C#, .NET, ASP.NET Core, Minimal APIs, ASP.NET MVC, Node.js, REST APIs |
+| Frontend | React, JavaScript, Razor Pages|
 | Banco de Dados | SQL Server, PostgreSQL, DynamoDB, Redis |
-| Persistência | Entity Framework Core, LINQ, Fluent API, Migrations |
 | Mensageria e Comunicação | RabbitMQ, SignalR, Processamento Assíncrono |
-| Cloud Computing | AWS, EC2, IAM, S3, VPC, CloudWatch, Security Groups |
+| Cloud Computing | AWS, EC2, IAM, S3, VPC, CloudWatch, Security Groups, |
 | Infraestrutura | Linux, VPS, Docker, Docker Compose, Docker Swarm, Kubernetes, Portainer, Komodo |
-| DevOps | Git, GitHub, Bitbucket, CI/CD, Pipelines, Deploy Automatizado |
+| DevOps | Git, GitHub, Bitbucket, CI/CD, ArgoCD, Pipelines, Deploy Automatizado |
 | Segurança | JWT, LLDAP, Rate Limiting, Least Privilege |
 | Qualidade e Testes | xUnit, MSTest, Testcontainers, SonarQube |
-| Documentação | Swagger, OpenAPI, Postman |
 | Observabilidade | Grafana, Prometheus, Loki, Serilog, Uptime Kuma, Health Checks |
 
 ———
@@ -95,25 +89,6 @@ Utilização de assistentes e agentes de IA como ferramentas de apoio à engenha
 - Apoio à investigação de problemas e documentação técnica.
 
 AI Agents AI Coding Assistants Prompt Engineering Skills Specs Custom Instructions Development Automation
-
-———
-
-## Formação Acadêmica
-
-Análise e Desenvolvimento de Sistemas
-Universidade Estácio de Sá
-
-## Cursos Complementares
-
-| Curso | Instrutor |
-|:---|:---|
-| Web API ASP.NET Core .NET | José Carlos Macoratti |
-| Metodologias Ágeis com Scrum | Gustavo Farias |
-
-## Idiomas
-
-- Português — Nativo
-- Inglês — Intermediário
 
 ———
 <div align="center">
